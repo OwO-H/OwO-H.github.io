@@ -8,51 +8,70 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+# 👨‍🎓 About Me
 
-<span class='anchor' id='about-me'></span>
+<div class="profile-introduction" markdown="1">
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+I am currently a master's student at the School of Automation, [Beijing Institute of Technology](https://www.bit.edu.cn/), supervised by [Prof. Yufeng Zhan](https://ray-zhan.github.io/). Before that, I received my B.Eng. degree in Artificial Intelligence from [China University of Mining and Technology](https://www.cumt.edu.cn/). My research interests include VLM reference acceleration and MLLM system resource scheduling.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+</div>
+
+<span class="anchor" id="news"></span>
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+
+<div class="news-list" markdown="1
+  
+*2026.11 🎉* We released "*[Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding](https://arxiv.org/abs/2611.35867)*", a training-free framework for VLM reference acceleration on tree-structured speculative decoding. Check out the [paper](https://arxiv.org/abs/2611.35867)!
+
+*2026.09*  Served as the Party Branch Secretary of the School of Automation, Yangtze Delta Region Academy of Beijing Institute of Technology.
+  
+*2025.09*  Started my master's studies at the School of Automation, Beijing Institute of Technology.
+
+</div>
+
+<span class="anchor" id="education"></span>
+
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<article class="project">
+          <h3>Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding</h3>
+          <p>Qishu Hu</strong>, Haozhao Wang, Zicong Hong, Yufeng Zhan, Yuanqing Xia</p>
+          <a href="https://arxiv.org/abs/2611.35867">Paper</a>
+</article>
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+# 📖 Education
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+<div class="timeline-list" markdown="1">
+
+- **2025.09 – Present · Master’s Student**, School of Automation, Beijing Institute of Technology. Admitted through recommendation. Advisor: Yufeng Zhan.
+- **2021.09 – 2025.06 · B.Eng. in Artificial Intelligence**, China University of Mining and Technology. Overall score: 89.67; rank: 4/106 (top 5%)..
+
 </div>
+
+<span class="anchor" id="publications"></span>
+
+
+# 🎖 Honors & Awards
+
+<div class="timeline-list honor-list" markdown="1">
+
+- **2026.11** First-Class Scholarship, Beijing Institute of Technology
+- **2025.11** First-Class Scholarship, Beijing Institute of Technology
+- **2024.12** National Scholarship, China University of Mining and Technology
+- **2024.08** Second Prize, 2024 Jiangsu Province TI Cup College Student Electronic Design Competition
+- **2023.12** First-Class Scholarship, China University of Mining and Technology
+- **2022.12** First-Class Scholarship, China University of Mining and Technology
+
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+<span class="anchor" id="contact"></span>
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+# ✉️ Contact
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
-
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+- **Email:** [qishuhu325@gmail.com](mailto:qishuhu325@gmail.com)
+- **GitHub:** [OwO-H](https://github.com/OwO-H)
+- **Institution:** Beijing Institute of Technology
