@@ -21,7 +21,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 # 🔥 News
 
-<div class="news-list" markdown="1>
+<div class="news-list" markdown="1">
   
 *2026.11 🎉* We released "*[Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding](https://arxiv.org/abs/2611.35867)*", a training-free framework for VLM reference acceleration on tree-structured speculative decoding. Check out the [paper](https://arxiv.org/abs/2611.35867)!
 
