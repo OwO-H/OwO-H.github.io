@@ -44,7 +44,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="publication"></span>
+<span class="anchor" id="publications"></span>
 
 
 
