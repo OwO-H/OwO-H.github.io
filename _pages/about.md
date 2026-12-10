@@ -16,7 +16,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="news"></span>
+<span class="anchor" id="about-me"></span>
 
 
 # 🔥 News
@@ -31,7 +31,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="education"></span>
+<span class="anchor" id="news"></span>
 
 
 # 📝 Publications 
@@ -41,6 +41,8 @@ I am currently a master's student at the School of Automation, [Beijing Institut
           <p>Qishu Hu</strong>, Haozhao Wang, Zicong Hong, Yufeng Zhan, Yuanqing Xia</p>
           <a href="https://arxiv.org/abs/2611.35867">Paper</a>
 </article>
+
+<span class="anchor" id="publication"></span>
 
 
 # 📖 Education
@@ -52,7 +54,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="publications"></span>
+<span class="anchor" id="education"></span>
 
 
 # 🎖 Honors & Awards
@@ -68,7 +70,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="contact"></span>
+<span class="anchor" id="honors"></span>
 
 # ✉️ Contact
 
