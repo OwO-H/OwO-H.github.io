@@ -47,8 +47,8 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 <div class="timeline-list" markdown="1">
 
-- **2025.09 – Present · Master’s Student**, School of Automation, Beijing Institute of Technology. Admitted through recommendation. Advisor: Yufeng Zhan.
-- **2021.09 – 2025.06 · B.Eng. in Artificial Intelligence**, China University of Mining and Technology. Overall score: 89.67; rank: 4/106 (top 5%)..
+- **2025.09 – Present**  Master’s Student in School of Automation, Beijing Institute of Technology. Admitted through recommendation. Advisor: Yufeng Zhan.
+- **2021.09 – 2025.06  B.Eng. in Artificial Intelligence**, China University of Mining and Technology. Overall score: 89.67; rank: 4/106 (top 5%)..
 
 </div>
 
@@ -59,12 +59,12 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 <div class="timeline-list honor-list" markdown="1">
 
-- **2026.11** First-Class Scholarship, Beijing Institute of Technology
-- **2025.11** First-Class Scholarship, Beijing Institute of Technology
-- **2024.12** National Scholarship, China University of Mining and Technology
-- **2024.08** Second Prize, 2024 Jiangsu Province TI Cup College Student Electronic Design Competition
-- **2023.12** First-Class Scholarship, China University of Mining and Technology
-- **2022.12** First-Class Scholarship, China University of Mining and Technology
+- **2026.11**  First-Class Scholarship, Beijing Institute of Technology
+- **2025.11**  First-Class Scholarship, Beijing Institute of Technology
+- **2024.12**  National Scholarship, China University of Mining and Technology
+- **2024.08**  Second Prize, 2024 Jiangsu Province TI Cup College Student Electronic Design Competition
+- **2023.12**  First-Class Scholarship, China University of Mining and Technology
+- **2022.12**  First-Class Scholarship, China University of Mining and Technology
 
 </div>
 
