@@ -7,6 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<span class="anchor" id="about-me"></span>
 
 # 👨‍🎓 About Me
 
@@ -16,7 +17,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="about-me"></span>
+<span class="anchor" id="news"></span>
 
 
 # 🔥 News
@@ -31,7 +32,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="news"></span>
+<span class="anchor" id="education"></span>
 
 
 # 📖 Education
@@ -43,7 +44,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="education"></span>
+<span class="anchor" id="publication"></span>
 
 
 
@@ -55,7 +56,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
           <a href="https://arxiv.org/abs/2611.35867">Paper</a>
 </article>
 
-<span class="anchor" id="publication"></span>
+<span class="anchor" id="honors"></span>
 
 
 
@@ -72,7 +73,7 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 
 </div>
 
-<span class="anchor" id="honors"></span>
+<span class="anchor" id="contact"></span>
 
 # ✉️ Contact
 
