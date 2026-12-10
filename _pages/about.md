@@ -34,17 +34,6 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 <span class="anchor" id="news"></span>
 
 
-# 📝 Publications 
-
-<article class="project">
-          <h3>Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding</h3>
-          <p>Qishu Hu</strong>, Haozhao Wang, Zicong Hong, Yufeng Zhan, Yuanqing Xia</p>
-          <a href="https://arxiv.org/abs/2611.35867">Paper</a>
-</article>
-
-<span class="anchor" id="publication"></span>
-
-
 # 📖 Education
 
 <div class="timeline-list" markdown="1">
@@ -55,6 +44,19 @@ I am currently a master's student at the School of Automation, [Beijing Institut
 </div>
 
 <span class="anchor" id="education"></span>
+
+
+
+# 📝 Publications 
+
+<article class="project">
+          <h3>Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding</h3>
+          <p>Qishu Hu</strong>, Haozhao Wang, Zicong Hong, Yufeng Zhan, Yuanqing Xia</p>
+          <a href="https://arxiv.org/abs/2611.35867">Paper</a>
+</article>
+
+<span class="anchor" id="publication"></span>
+
 
 
 # 🎖 Honors & Awards
